@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  color: white !important;
+  background-color: #050505 !important;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #050505 !important;
+  color: white !important;
+  font-family: sans-serif;
+}
+
+.tape-cell {
+  color: white !important;
+  background-color: #1a1a1a !important;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
